@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Removed theme-color meta to avoid compatibility warning -->
+    <meta name="msapplication-TileColor" content="#07263f">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Department of Software Engineering — teaching, research and innovation.">
+    <meta property="og:title" content="Department of Software Engineering">
+    <meta property="og:description" content="Education, research and innovation in software engineering.">
+    <meta property="og:image" content="images/logo.png">
+    <title>Department of Software Engineering</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="side-menu collapsed" aria-hidden="true">
+        <button id="side-toggle" class="side-toggle" aria-expanded="false" aria-controls="side-nav"
+            aria-label="Toggle side menu">☰</button>
+        <nav id="side-nav" class="side-nav" aria-label="Side navigation" aria-hidden="true">
+            <ul>
+                <li class="has-children">
+                    <button class="menu-item" aria-expanded="false">Sections <span class="caret">▸</span></button>
+                    <ul class="sub-menu">
+                    </ul>
+                </li>
+                <li class="has-children">
+                    <button class="menu-item" aria-expanded="false">Resources <span class="caret">▸</span></button>
+                    <ul class="sub-menu">
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Labs</a></li>
+                        <li><a href="#">Events</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home">
+                <img src="images/logo.png" alt="Department of Software Engineering logo" class="logo" loading="lazy">
+                <div class="brand-text">
+                    <h1>Department of Software Engineering</h1>
+                    <p class="tagline">Education • Research • Innovation</p>
+                </div>
+            </a>
+
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-nav">☰</button>
+
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation" aria-hidden="true">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#staff">Our Staff</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Advancing Innovation Through Software Engineering</h2>
+                    <p>Join our community of leadership, learners and researchers driving innovation in Software
+                        Engineering Education and Research.</p>
+                    <div class="cta">
+                        <a class="btn" href="#courses">Apply Now</a>
+                        <a class="btn ghost" href="#about">Learn More</a>
+                    </div>
+
+                </div>
+                <div class="hero-image" aria-hidden="true">
+                    <div class="square" aria-hidden="true">
+                        <div class="pulse"></div>
+                        <div class="gear" aria-hidden="true"></div>
+                        <div class="code-rain" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container about">
+            <h2>About Us</h2>
+            <p>The Department of Software Engineering is committed to delivering world-class education and advancing
+                cutting-edge research. Our programs emphasize rigorous academic training, practical application of
+                skills, and interdisciplinary collaboration, preparing graduates to lead and innovate in the evolving
+                landscape of technology.</p>
+        </section>
+
+        <section id="staff" class="container">
+            <h2>Our Staff</h2>
+            <div class="grid staff-grid">
+                <div class="card">
+                    <img src="images/person1.jpg" alt="Mr. Linus Torvalds" class="avatar" loading="lazy">
+                    <h3>Mr. Linus Torvalds </h3>
+                    <p class="muted">Creator of Linux
+                        Renowned for developing the Linux kernel, the foundation of modern open-source systems.</p>
+                </div>
+                <div class="card">
+                    <img src="images/person2.jpg" alt="Mr. Guido van Rossum" class="avatar" loading="lazy">
+                    <h3>Mr. Guido van Rossum</h3>
+                    <p class="muted">Creator of Python
+                        Designed Python, one of the most widely used programming languages in AI and data science.</p>
+                </div>
+                <div class="card">
+                    <img src="images/person3.jpg" alt="Dr. James Gosling" class="avatar" loading="lazy">
+                    <h3>Dr. James Gosling </h3>
+                    <p class="muted">Father of Java
+                        Developed Java, a language central to enterprise applications and Android development.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="container">
+            <h2>Courses Offered</h2>
+            <div class="grid course-grid">
+                <div class="card">
+                    <h3>Bachelor of Science (B.Sc.) in Computer Science</h3>
+                    <p class="muted">Provides a strong foundation in computing, programming, and software engineering
+                        principles. Emphasis is placed on practical skills, problem-solving, and interdisciplinary
+                        collaboration.</p>
+                </div>
+                <div class="card">
+                    <h3>Master of Science (M.Sc.) in Artificial Intelligence </h3>
+                    <p class="muted">Focuses on advanced AI concepts, machine learning, and intelligent systems.
+                        Students engage in cutting-edge research projects and industry-driven applications.</p>
+                </div>
+                <div class="card">
+                    <h3>Short Courses and Certifications</h3>
+                    <p class="muted">Designed for professionals seeking to enhance their expertise in specialized areas
+                        of software engineering, programming, and emerging technologies. Flexible formats support career
+                        advancement and lifelong learning.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div>
+                    <p>Email: <a href="mailto:csdept@example.com">godswillabobo530@gmail.com</a></p>
+                    <p>Phone: +2348038152460</p>
+                </div>
+                <form class="contact-form" action="#">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+                    <button class="btn" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Department of Software Engineering. All rights reserved.</p>
+            <div class="social muted">Follow us:
+                <a href="https://github.com/godswillabobo530-crypto" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/godswill-abobo-b5a0693a9" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast-container" aria-live="polite" aria-atomic="true" hidden></div>
+
+</body>
+
+</html>
